@@ -51,7 +51,7 @@ public class OrderService(IMapper mapper)
 
 ## Requirements
 
-- .NET 6 or later (targets `net10.0` in this repository)
+- Targets and tested against `net10.0`
 - `Microsoft.Extensions.DependencyInjection` (for DI integration)
 
 ## Pages

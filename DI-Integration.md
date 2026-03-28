@@ -47,9 +47,7 @@ This means the registry's parameterless constructor can be `public`, `internal`,
 Private constructors are also accepted. The registry class itself must be concrete (not abstract)
 and a subclass of `MappingRegistry`.
 
-> **Note:** Private *nested* classes cannot be discovered by assembly scanning because reflection
-> cannot create instances of them externally. Make registries top-level classes or at minimum
-> non-private nested classes.
+> **Note:** While private *nested* classes may be discovered by assembly scanning, the behaviour is **not** officially supported.
 
 ## Injecting IMapper
 
